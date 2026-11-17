@@ -12,3 +12,11 @@ __pycache__/
 # 중간 산출물
 *.html.bak
 _*_tmp.ipynb
+
+# 학습 산출물: 모델 파일과 CatBoost 학습 로그
+*.pkl
+catboost_info/
+catboost_*/
+
+# 교재 PDF
+02_ML_ToyProject/생성형AI 기반 모델개발 실습.pdf
