@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>skala-machine_running 개발 타임라인</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #F7F7F8; color: #111113; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1080px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+      text-transform: uppercase; color: #6B6B73; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: #111113; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 1000px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">개발 타임라인 · skala-machine_running</p>
+    <h1>skala-machine_running 개발 타임라인</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1000 456" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="timeline-title timeline-desc">
+        <title id="timeline-title">skala-machine_running 개발 타임라인</title>
+        <desc id="timeline-desc">2026년 09월 10일 첫 커밋부터 11월 17일까지 커밋 5건을 바꾼 폴더별 레인에 놓은 gantt 그림.</desc>
+        <defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6B6B73"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5E4460"/></marker><marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2459D6"/></marker></defs>
+        <rect width="100%" height="100%" fill="#F7F7F8"/>
+        <path d="M 307.5,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 317.2,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="327.0" y1="92" x2="327.0" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 375.7,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 385.4,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="395.1" y1="92" x2="395.1" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 443.8,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 453.6,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="463.3" y1="92" x2="463.3" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 512.0,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 521.7,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="531.5" y1="92" x2="531.5" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 580.2,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 589.9,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="599.7" y1="92" x2="599.7" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 648.3,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 658.1,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="667.8" y1="92" x2="667.8" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 716.5,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 726.3,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="736.0" y1="92" x2="736.0" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 784.7,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 794.4,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="804.2" y1="92" x2="804.2" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 852.9,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 862.6,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="872.3" y1="92" x2="872.3" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <path d="M 921.0,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <path d="M 930.8,128 h 9.7 v 188 h -9.7 Z" fill="rgba(17,17,19,0.04)"/>
+        <line x1="940.5" y1="92" x2="940.5" y2="316" stroke="rgba(17,17,19,0.12)" stroke-width="0.8"/>
+        <line x1="288" y1="128" x2="960" y2="128" stroke="rgba(17,17,19,0.18)" stroke-width="0.8"/>
+        <line x1="291.9" y1="128" x2="291.9" y2="324" stroke="rgba(17,17,19,0.45)" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="956.7" y1="128" x2="956.7" y2="344" stroke="rgba(17,17,19,0.45)" stroke-width="1" stroke-dasharray="3,3"/>
+        <rect x="291.9" y="164" width="6.0" height="22" rx="4" fill="#33343A"/>
+        <line x1="292.9" y1="167" x2="292.9" y2="183" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <rect x="291.9" y="220" width="664.8" height="22" rx="4" fill="#33343A"/>
+        <line x1="955.7" y1="223" x2="955.7" y2="239" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <line x1="292.9" y1="223" x2="292.9" y2="239" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <line x1="292.9" y1="223" x2="292.9" y2="239" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <line x1="292.9" y1="223" x2="292.9" y2="239" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <rect x="291.9" y="276" width="664.8" height="22" rx="4" fill="#77777F"/>
+        <line x1="955.7" y1="279" x2="955.7" y2="295" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <line x1="955.7" y1="279" x2="955.7" y2="295" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <line x1="292.9" y1="279" x2="292.9" y2="295" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
+        <text x="40" y="44" fill="#111113" font-size="18" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">skala-machine_running 개발 타임라인</text>
+        <text x="40" y="68" fill="#6B6B73" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">2026-09-10 09:34 → 11-17 15:55 · 커밋 5건 · main 기준</text>
+        <text x="292.9" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">10</text>
+        <text x="312.3" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">12</text>
+        <text x="331.0" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">09/14 월</text>
+        <text x="331.8" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">14</text>
+        <text x="351.3" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">16</text>
+        <text x="370.8" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">18</text>
+        <text x="390.3" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">20</text>
+        <text x="399.1" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">09/21 월</text>
+        <text x="409.7" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">22</text>
+        <text x="429.2" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">24</text>
+        <text x="448.7" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">26</text>
+        <text x="467.3" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">09/28 월</text>
+        <text x="468.2" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">28</text>
+        <text x="487.7" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">30</text>
+        <text x="507.1" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">02</text>
+        <text x="526.6" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">04</text>
+        <text x="535.5" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">10/05 월</text>
+        <text x="546.1" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">06</text>
+        <text x="565.6" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">08</text>
+        <text x="585.0" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">10</text>
+        <text x="603.7" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">10/12 월</text>
+        <text x="604.5" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">12</text>
+        <text x="624.0" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">14</text>
+        <text x="643.5" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">16</text>
+        <text x="663.0" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">18</text>
+        <text x="671.8" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">10/19 월</text>
+        <text x="682.4" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">20</text>
+        <text x="701.9" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">22</text>
+        <text x="721.4" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">24</text>
+        <text x="740.0" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">10/26 월</text>
+        <text x="740.9" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">26</text>
+        <text x="760.3" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">28</text>
+        <text x="779.8" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">30</text>
+        <text x="799.3" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">01</text>
+        <text x="808.2" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">11/02 월</text>
+        <text x="818.8" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">03</text>
+        <text x="838.3" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">05</text>
+        <text x="857.7" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">07</text>
+        <text x="876.3" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">11/09 월</text>
+        <text x="877.2" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">09</text>
+        <text x="896.7" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">11</text>
+        <text x="916.2" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">13</text>
+        <text x="935.7" y="120" fill="rgba(107,107,115,0.55)" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">15</text>
+        <text x="944.5" y="102" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">11/16 월</text>
+        <text x="955.1" y="120" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">17</text>
+        <text x="248" y="160" fill="#111113" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">01_SKALA_MLDL</text>
+        <text x="248" y="178" fill="#6B6B73" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">실습 4개 · 박상명</text>
+        <text x="291.9" y="156" fill="#111113" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">커밋 1건 · 09-10</text>
+        <text x="248" y="216" fill="#111113" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">02_ML_ToyProject</text>
+        <text x="248" y="234" fill="#6B6B73" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">개념 정리 · 종합실습 · 박상명</text>
+        <text x="291.9" y="212" fill="#111113" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">커밋 4건 · 09-10 → 11-17</text>
+        <text x="248" y="272" fill="#111113" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">루트</text>
+        <text x="248" y="290" fill="#6B6B73" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">README · 노트북 · 설정 · 박상명</text>
+        <text x="291.9" y="268" fill="#111113" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">커밋 3건 · 09-10 → 11-17</text>
+        <text x="298.4" y="340" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">첫 커밋 · 09-10</text>
+        <text x="885.6" y="360" fill="#111113" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">종합실습 결과물 · 11-17</text>
+        <line x1="40" y1="388" x2="960" y2="388" stroke="rgba(17,17,19,0.1)" stroke-width="0.8"/>
+        <text x="40" y="424" fill="#6B6B73" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">LEGEND</text>
+        <rect x="120" y="412" width="28" height="16" rx="3" fill="#33343A"/>
+        <text x="156" y="425" fill="#6B6B73" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">코드</text>
+        <rect x="208" y="412" width="28" height="16" rx="3" fill="#77777F"/>
+        <text x="244" y="425" fill="#6B6B73" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">문서·자료·설정</text>
+        <line x1="368" y1="412" x2="368" y2="428" stroke="#6B6B73" stroke-width="1"/>
+        <text x="380" y="425" fill="#6B6B73" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">커밋 1건</text>
+        <line x1="468" y1="412" x2="468" y2="428" stroke="rgba(17,17,19,0.45)" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="480" y="425" fill="#6B6B73" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">이정표</text>
+        <text x="960" y="425" fill="#6B6B73" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="end">시각은 KST · 레인은 커밋이 바꾼 최상위 폴더</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
