@@ -6,6 +6,7 @@ Practice #2 — 학습된 모델을 bank_churn_model.pkl 로 저장
        날짜 파생(accountOpeningDate -> Tenure)까지 파이프라인 안에 넣는다.
        그래야 Practice #3 에서 원본 CSV 를 그대로 넣어도 동작한다.
 """
+from pathlib import Path
 import numpy as np, pandas as pd, cloudpickle
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
@@ -15,7 +16,7 @@ from sklearn.preprocessing import OneHotEncoder, FunctionTransformer
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score, roc_auc_score
 
-D = "/Users/psm/workspace/skala-machine_running/02_ML_ToyProject/"
+D = str(Path(__file__).resolve().parent) + "/"   # 데이터는 이 파일과 같은 폴더에 있다
 RS = 42
 
 # ── 파이프라인 1단계 : 원본 컬럼 -> 모델 입력 ────────────────────

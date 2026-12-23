@@ -100,7 +100,7 @@ python3.11 -m venv .venv
 - 노트북은 자기 폴더 기준으로 그림을 저장한다.
 
 > [!WARNING]
-> `02_ML_ToyProject/practice1_rf.py`~`practice3_predict.py`는 데이터 경로가 작성자 PC의 절대 경로(`D = "/Users/..."`)로 박혀 있다. 다른 PC에서는 `D`를 고친 뒤 실행한다.
+> `02_ML_ToyProject/practice1_rf.py`~`practice3_predict.py`는 스크립트와 같은 폴더의 데이터를 읽는다. `practice3_predict.py`는 `practice2_save.py`가 만드는 `bank_churn_model.pkl`이 있어야 하므로 2번을 먼저 실행한다.
 
 ## 상세 문서
 
