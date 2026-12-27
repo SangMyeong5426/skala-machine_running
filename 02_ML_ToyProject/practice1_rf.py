@@ -8,6 +8,7 @@ Practice #1 — 고객 이탈 예측 모델 (Random Forest)
   - 제외 컬럼 : CustomerId, Surname
   - 분할     : Train 60% / Validation 20% / Test 20%
 """
+from pathlib import Path
 import numpy as np, pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
@@ -18,7 +19,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score, roc_auc_score
 from sklearn.inspection import permutation_importance
 
-D = "/Users/psm/workspace/skala-machine_running/02_ML_ToyProject/"
+D = str(Path(__file__).resolve().parent) + "/"   # 데이터는 이 파일과 같은 폴더에 있다
 RS = 42
 df = pd.read_csv(D + "bank_churn_train.csv")
 

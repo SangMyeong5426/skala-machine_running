@@ -5,8 +5,9 @@ Practice #3 — 저장된 모델로 신규 고객 이탈 Score 생성
   입력 : bank_churn_model.pkl + bank_churn_new.csv
   출력 : bank_churn_new_scored.csv
 """
+from pathlib import Path
 import pandas as pd, numpy as np, cloudpickle
-D = "/Users/psm/workspace/skala-machine_running/02_ML_ToyProject/"
+D = str(Path(__file__).resolve().parent) + "/"   # 데이터는 이 파일과 같은 폴더에 있다
 
 # ── 모델 로드 ──
 with open(D + "bank_churn_model.pkl", "rb") as f:
